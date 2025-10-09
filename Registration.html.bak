@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="Generator" content="EditPlus®">
+  <meta name="Author" content="">
+  <meta name="Keywords" content="">
+  <meta name="Description" content="">
+  <title>Document</title>
+ </head>
+ <body>
+ 
+  <form method="post" action="Login.html">
+ <center><h1>Registration</h1></center>
+ <center><table>
+ <tr>
+	<td>Name</td>
+	<td><input type="text" name=""></td>
+ </tr>
+ <tr>
+	<td>Email</td>
+	<td><input type="email" name=""></td>
+ </tr>
+ <tr>
+	<td>Phone</td>
+	<td><input type="number" name="" min="" max=""></td>
+ </tr>
+ <tr>
+	<td>Address</td>
+	<td><textarea name="" rows="" cols=""></textarea></td>
+ </tr>
+ <tr>
+	<td>Username</td>
+	<td><input type="text" name=""></td>
+ </tr>
+ <tr>
+	<td>Password</td>
+	<td><input type="password" name=""></td>
+ </tr>
+ <tr>
+	<td><input type="submit"></td>
+	<td><input type="reset"></td>
+ </tr>
+ </table></center>
+ </form>
+
+ </body>
+</html>
